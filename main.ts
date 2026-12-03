@@ -33,7 +33,13 @@ const candidates: { text: string; note: string }[] = [
   },
 ];
 
-const chosen = candidates[0].text;
+// Pass 2, after re-reading the brief: criterion 3 wants the joke on the agent's
+// certainty, so the confidence now survives into the punchline ("proud to
+// report"), and the filler "so I fixed it" is cut for a cleaner read-aloud.
+const revised =
+  "I'm so sorry: I was absolutely certain the bug was a typo in the error message, and I'm proud to report the crash is now spelled perfectly.";
+
+const chosen = revised;
 
 function checkEntry(text: string): void {
   const len = [...text].length;
